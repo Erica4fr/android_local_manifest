@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
     <!-- Raspberry Pi -->
-    <project path="device/brcm/rpi3" name="lineage-rpi/android_device_brcm_rpi3" />
+    <project path="device/brcm/rpi3" name="Erica4fr/android_device_brcm_rpi3" revision="lineage-17.1-rpi3" />
     <project path="device/brcm/rpi4" name="lineage-rpi/android_device_brcm_rpi4" />
-    <project path="device/brcm/rpi-common" name="lineage-rpi/android_device_brcm_rpi-common" />
+    <project path="device/brcm/rpi-common" name="Erica4fr/android_device_brcm_rpi-common" revision="lineage-17.1-rpi3" />
     <project path="kernel/brcm/rpi" name="lineage-rpi/android_kernel_brcm_rpi" />
-    <project path="kernel/brcm/rpi-4.19" name="lineage-rpi/android_kernel_brcm_rpi" revision="lineage-17.1-4.19" />
+    <project path="kernel/brcm/rpi-4.19" name="Erica4fr/android_kernel_brcm_rpi" revision="lineage-17.1-4.19-rpi3" />
     <project path="vendor/brcm" name="lineage-rpi/proprietary_vendor_brcm" />
 
     <!-- Graphics -->
@@ -18,6 +18,10 @@
     <project path="external/libdrm" name="lineage-rpi/android_external_libdrm" />
     <project path="external/mesa3d" name="lineage-rpi/android_external_mesa3d" />
     <project path="external/minigbm" name="lineage-rpi/android_external_minigbm" />
+
+    <!-- Settings -->
+    <remove-project name="LineageOS/android_packages_apps_Settings" />
+    <project path="packages/apps/Settings" name="Erica4fr/android_packages_apps_Settings" revision="lineage-17.1-rpi3" groups="pdk-fs" />
 
     <!-- Misc additions -->
     <project path="external/ir-keytable" name="lineage-rpi/android_external_ir-keytable" />
