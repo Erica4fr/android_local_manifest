@@ -31,9 +31,10 @@ Tested on a Raspberry Pi 3 Model B v1.2 connected to a 1366x768 TV.
   - HDMI at the TV's native mode, with the navigation bar;
   - USB mouse;
   - Ethernet and Wi-Fi (BCM43430);
-  - adb over the network.
+  - adb over the network;
+  - sound over HDMI or the headphone jack, with music through the software decoders.
 - **Not yet:**
-  - sound over HDMI or the headphone jack: the primary audio HAL is a stub, though USB sound cards should work;
+  - video playback: the software decoder (media.swcodec) can't load the graphics mapper on this VNDK-lite build;
   - Bluetooth, which is disabled on purpose;
   - SELinux enforcing: the build runs permissive.
 - **Not tested:** the Pi 3 B+ and the Pi 4. `device/brcm/rpi-common` is shared with the Pi 4, so its changes reach that build too.
