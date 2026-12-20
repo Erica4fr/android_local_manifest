@@ -11,14 +11,16 @@ It started from KonstaKANG's [lineage-rpi](https://github.com/lineage-rpi) manif
 
 Without that repo, an image built from the public tree resets back to the firmware's rainbow screen five seconds into the kernel.
 
-This fork points four projects to branches that fix that and more:
+This fork points six projects to branches that fix that and more:
 
 | Project | Fork and branch | Changes |
 |---|---|---|
 | `device/brcm/rpi3` | [android_device_brcm_rpi3](https://github.com/Erica4fr/android_device_brcm_rpi3/commits/lineage-17.1-rpi3) `lineage-17.1-rpi3` | `/data` by device path; display mode from `resolution.txt`; V3D kept active; wakelock; HDMI forced connected; boot log capture, adb over network, pstore and watchdog for debugging |
-| `device/brcm/rpi-common` | [android_device_brcm_rpi-common](https://github.com/Erica4fr/android_device_brcm_rpi-common/commits/lineage-17.1-rpi3) `lineage-17.1-rpi3` | `/boot` mount point; XML audio policy and a generic audio HAL; software keymaster; feature list; navigation bar; display always on; Wi-Fi |
+| `device/brcm/rpi-common` | [android_device_brcm_rpi-common](https://github.com/Erica4fr/android_device_brcm_rpi-common/commits/lineage-17.1-rpi3) `lineage-17.1-rpi3` | `/boot` mount point; full VNDK; audio HAL for HDMI and the headphone jack; media codec list; software keymaster; feature list; navigation bar; display always on; Wi-Fi |
 | `kernel/brcm/rpi-4.19` | [android_kernel_brcm_rpi](https://github.com/Erica4fr/android_kernel_brcm_rpi/commits/lineage-17.1-4.19-rpi3) `lineage-17.1-4.19-rpi3` | two brcmfmac NULL pointer panics; `merge_config.sh` with toybox; `nocomposite` for the vc4-kms-v3d overlay; debug config fragment |
 | `packages/apps/Settings` | [android_packages_apps_Settings](https://github.com/Erica4fr/android_packages_apps_Settings/commits/lineage-17.1-rpi3) `lineage-17.1-rpi3` | Developer options crash on devices without Wi-Fi |
+| `external/minigbm` | [android_external_minigbm](https://github.com/Erica4fr/android_external_minigbm/commits/lineage-17.1-rpi3) `lineage-17.1-rpi3` | YUV buffers (flexible YUV and YV12) for vc4, needed for video |
+| `external/drm_hwcomposer` | [android_external_drm_hwcomposer](https://github.com/Erica4fr/android_external_drm_hwcomposer/commits/lineage-17.1-rpi3) `lineage-17.1-rpi3` | upstream backport so it builds with the full VNDK |
 
 Every commit message explains the problem, the change and how it was tested.
 
@@ -32,9 +34,9 @@ Tested on a Raspberry Pi 3 Model B v1.2 connected to a 1366x768 TV.
   - USB mouse;
   - Ethernet and Wi-Fi (BCM43430);
   - adb over the network;
-  - sound over HDMI or the headphone jack, with music through the software decoders.
+  - sound over HDMI or the headphone jack;
+  - music and video through the software decoders.
 - **Not yet:**
-  - video playback: the software decoder (media.swcodec) can't load the graphics mapper on this VNDK-lite build;
   - Bluetooth, which is disabled on purpose;
   - SELinux enforcing: the build runs permissive.
 - **Not tested:** the Pi 3 B+ and the Pi 4. `device/brcm/rpi-common` is shared with the Pi 4, so its changes reach that build too.

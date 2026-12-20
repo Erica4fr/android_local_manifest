@@ -13,11 +13,11 @@
     <remove-project name="platform/external/libdrm" />
     <remove-project name="platform/external/mesa3d" />
     <remove-project name="platform/external/minigbm" />
-    <project path="external/drm_hwcomposer" name="lineage-rpi/android_external_drm_hwcomposer" />
+    <project path="external/drm_hwcomposer" name="Erica4fr/android_external_drm_hwcomposer" revision="lineage-17.1-rpi3" />
     <project path="external/gbm_gralloc" name="lineage-rpi/android_external_gbm_gralloc" />
     <project path="external/libdrm" name="lineage-rpi/android_external_libdrm" />
     <project path="external/mesa3d" name="lineage-rpi/android_external_mesa3d" />
-    <project path="external/minigbm" name="lineage-rpi/android_external_minigbm" />
+    <project path="external/minigbm" name="Erica4fr/android_external_minigbm" revision="lineage-17.1-rpi3" />
 
     <!-- Settings -->
     <remove-project name="LineageOS/android_packages_apps_Settings" />
