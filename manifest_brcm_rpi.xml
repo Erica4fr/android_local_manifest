@@ -6,7 +6,7 @@
     <project path="device/brcm/rpi-common" name="Erica4fr/android_device_brcm_rpi-common" revision="lineage-17.1-rpi3" />
     <project path="kernel/brcm/rpi" name="lineage-rpi/android_kernel_brcm_rpi" />
     <project path="kernel/brcm/rpi-4.19" name="Erica4fr/android_kernel_brcm_rpi" revision="lineage-17.1-4.19-rpi3" />
-    <project path="vendor/brcm" name="lineage-rpi/proprietary_vendor_brcm" />
+    <project path="vendor/brcm" name="Erica4fr/proprietary_vendor_brcm" revision="lineage-17.1-rpi3" />
 
     <!-- Graphics -->
     <remove-project name="platform/external/drm_hwcomposer" />
