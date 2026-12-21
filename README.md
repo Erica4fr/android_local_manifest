@@ -13,7 +13,7 @@ It started from KonstaKANG's [lineage-rpi](https://github.com/lineage-rpi) manif
 
 Without that repo, an image built from the public tree resets back to the firmware's rainbow screen five seconds into the kernel.
 
-This fork points twelve projects to branches that fix that and more:
+This fork points thirteen projects to branches that fix that and more:
 
 | Project | Fork and branch | Changes |
 |---|---|---|
@@ -29,6 +29,7 @@ This fork points twelve projects to branches that fix that and more:
 | `frameworks/native` | [android_frameworks_native](https://github.com/Erica4fr/android_frameworks_native/commits/lineage-17.1-rpi3) `lineage-17.1-rpi3` | the right mouse button as Back, behind `ro.input.right_button_back` |
 | `external/openssh` | [android_external_openssh](https://github.com/Erica4fr/android_external_openssh/commits/lineage-17.1-rpi3) `lineage-17.1-rpi3` | `StrictModes no`, so sshd accepts keys under `/data` |
 | `external/su` | [android_system_extras_su](https://github.com/Erica4fr/android_system_extras_su/commits/lineage-17.1-rpi3) `lineage-17.1-rpi3` | the LineageOS 17.0 su and its daemon, adapted to 17.1 |
+| `vendor/brcm` | [proprietary_vendor_brcm](https://github.com/Erica4fr/proprietary_vendor_brcm/commits/lineage-17.1-rpi3) `lineage-17.1-rpi3` | two unused Android Things graphics libraries removed; the Wi-Fi and Bluetooth firmware licences installed next to the firmware and on the boot partition |
 
 Every commit message explains the problem, the change and how it was tested.
 
