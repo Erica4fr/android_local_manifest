@@ -36,6 +36,10 @@
     <project path="external/openssh" name="Erica4fr/android_external_openssh" revision="lineage-17.1-rpi3" groups="pdk" />
     <project path="external/su" name="Erica4fr/android_system_extras_su" revision="lineage-17.1-rpi3" />
 
+    <!-- Right mouse button as Back -->
+    <remove-project name="LineageOS/android_frameworks_native" />
+    <project path="frameworks/native" name="Erica4fr/android_frameworks_native" revision="lineage-17.1-rpi3" groups="pdk" />
+
     <!-- External camera provider -->
     <remove-project name="LineageOS/android_hardware_interfaces" />
     <project path="hardware/interfaces" name="Erica4fr/android_hardware_interfaces" revision="lineage-17.1-rpi3" groups="pdk" />
