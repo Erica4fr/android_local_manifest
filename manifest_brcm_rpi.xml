@@ -23,6 +23,10 @@
     <remove-project name="LineageOS/android_packages_apps_Settings" />
     <project path="packages/apps/Settings" name="Erica4fr/android_packages_apps_Settings" revision="lineage-17.1-rpi3" groups="pdk-fs" />
 
+    <!-- frameworks/av -->
+    <remove-project name="LineageOS/android_frameworks_av" />
+    <project path="frameworks/av" name="Erica4fr/android_frameworks_av" revision="lineage-17.1-rpi3" groups="pdk" />
+
     <!-- Camera2 -->
     <remove-project name="LineageOS/android_packages_apps_Camera2" />
     <project path="packages/apps/Camera2" name="Erica4fr/android_packages_apps_Camera2" revision="lineage-17.1-rpi3" groups="pdk-fs" />
